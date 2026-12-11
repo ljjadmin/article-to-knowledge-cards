@@ -1,0 +1,7 @@
+interface:
+  display_name: "知识卡片生成"
+  short_description: "把粘贴的文章或本地 md/txt 文件转成 5-8 张知识卡片"
+  default_prompt: "用 $make-knowledge-cards 把下面的内容整理成知识卡片："
+
+policy:
+  allow_implicit_invocation: true
